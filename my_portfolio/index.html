@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tharun K | Fiverr Freelancer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#0b0f16;
+  color:#fff;
+  scroll-behavior:smooth;
+}
+
+/* ===== HERO ===== */
+.hero{
+  height:100vh;
+  background-size:cover;
+  background-position:center;
+  position:relative;
+  transition:background-image 1s ease-in-out;
+}
+
+.hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.65);
+}
+
+.hero-content{
+  position:relative;
+  z-index:2;
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  animation:fadeUp 1.5s ease;
+}
+
+.hero h1{
+  font-size:3rem;
+  margin-bottom:10px;
+}
+
+.hero p{
+  opacity:0.9;
+  max-width:800px;
+}
+
+.hero a{
+  margin-top:25px;
+  padding:14px 30px;
+  background:#0d6efd;
+  color:white;
+  text-decoration:none;
+  border-radius:6px;
+  transition:0.3s;
+}
+
+.hero a:hover{
+  transform:scale(1.05);
+  background:#0b5ed7;
+}
+
+/* ===== DOTS ===== */
+.dots{
+  position:absolute;
+  bottom:25px;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  z-index:3;
+}
+
+.dot{
+  width:14px;
+  height:14px;
+  background:#bbb;
+  border-radius:50%;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.dot.active{
+  background:#0d6efd;
+  transform:scale(1.2);
+}
+
+/* ===== SECTIONS ===== */
+section{
+  padding:80px 10%;
+  text-align:center;
+  animation:fadeUp 1.2s ease;
+}
+
+h2{
+  color:#4da3ff;
+  margin-bottom:20px;
+}
+
+/* ===== ABOUT ===== */
+.about p{
+  max-width:800px;
+  margin:auto;
+  opacity:0.9;
+}
+
+/* ===== SKILLS ===== */
+.skill{
+  max-width:700px;
+  margin:20px auto;
+  text-align:left;
+}
+
+.skill span{
+  float:right;
+}
+
+.bar{
+  background:#222;
+  border-radius:20px;
+  overflow:hidden;
+  margin-top:8px;
+}
+
+.bar-fill{
+  height:10px;
+  width:0;
+  background:#0d6efd;
+  animation:fill 2s forwards;
+}
+
+/* ===== PORTFOLIO ===== */
+.portfolio a{
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 26px;
+  background:#0d6efd;
+  color:white;
+  border-radius:6px;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.portfolio a:hover{
+  background:#0b5ed7;
+}
+
+/* ===== CONTACT ===== */
+.contact p{
+  margin:8px 0;
+}
+
+/* ===== THANK YOU ===== */
+.thankyou{
+  background:#05070c;
+}
+
+.thankyou h2{
+  font-size:2rem;
+}
+
+.thankyou p{
+  opacity:0.85;
+}
+
+/* ===== FOOTER ===== */
+footer{
+  padding:20px;
+  background:#000;
+  text-align:center;
+  font-size:0.9rem;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeUp{
+  from{opacity:0; transform:translateY(40px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes fill{
+  from{width:0;}
+  to{width:var(--level);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero" id="hero">
+  <div class="hero-content">
+    <h1>Hi, I'm Tharun K</h1>
+    <p>Freelancer on Fiverr | Data Entry, Excel Automation & Python Scripting</p>
+    <a href="https://www.fiverr.com/s/38P7zPB" target="_blank">Hire Me on Fiverr →</a>
+  </div>
+
+  <div class="dots">
+    <div class="dot active" onclick="setImage(0)"></div>
+    <div class="dot" onclick="setImage(1)"></div>
+    <div class="dot" onclick="setImage(2)"></div>
+    <div class="dot" onclick="setImage(3)"></div>
+    <div class="dot" onclick="setImage(4)"></div>
+    <div class="dot" onclick="setImage(5)"></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about">
+  <h2>About Me</h2>
+  <p>
+    I am Tharun K, a dedicated Fiverr freelancer specializing in Data Entry,
+    Excel Automation, and Python Scripting. I help clients streamline their work
+    with accurate, efficient, and reliable solutions delivered on time.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section>
+  <h2>Skills</h2>
+
+  <div class="skill">
+    Data Entry <span>90%</span>
+    <div class="bar"><div class="bar-fill" style="--level:90%"></div></div>
+  </div>
+
+  <div class="skill">
+    Excel Automation <span>85%</span>
+    <div class="bar"><div class="bar-fill" style="--level:85%"></div></div>
+  </div>
+
+  <div class="skill">
+    Python Scripting <span>80%</span>
+    <div class="bar"><div class="bar-fill" style="--level:80%"></div></div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio">
+  <h2>Portfolio / Gigs</h2>
+  <p>Visit my Fiverr profile to see my completed projects and services.</p>
+  <a href="https://www.fiverr.com/s/38P7zPB" target="_blank">View My Gigs →</a>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+  <h2>Contact Me</h2>
+  <p>Email: veenaveena455@gmail.com</p>
+  <p>Phone: 7090094667</p>
+</section>
+
+<!-- THANK YOU -->
+<section class="thankyou">
+  <h2>Thank You</h2>
+  <p>
+    Thank you for visiting my portfolio. I look forward to collaborating with you
+    and delivering high-quality solutions that add real value to your work.
+  </p>
+</section>
+
+<footer>
+  © 2026 Tharun K | <a href="https://www.fiverr.com/s/38P7zPB" target="_blank" style="color:#4da3ff;">Fiverr Profile</a>
+</footer>
+
+<script>
+const images = [
+  "images/bg1.jpg",
+  "images/bg2.jpg",
+  "images/bg3.jpg",
+  "images/bg4.jpg",
+  "images/bg5.jpg",
+  "images/bg6.jpg"
+];
+
+let index = 0;
+const hero = document.getElementById("hero");
+const dots = document.querySelectorAll(".dot");
+
+function setImage(i){
+  index = i;
+  hero.style.backgroundImage = `url(${images[i]})`;
+  dots.forEach(d => d.classList.remove("active"));
+  dots[i].classList.add("active");
+}
+
+function autoSlide(){
+  index = (index + 1) % images.length;
+  setImage(index);
+}
+
+setImage(0);
+setInterval(autoSlide, 30000); // 30 seconds
+</script>
+
+</body>
+</html>
